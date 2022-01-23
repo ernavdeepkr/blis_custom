@@ -3,7 +3,6 @@
   {{ $datestr := (partial "date.html" (dict "date" .Date "language" $.Page.Language "format" "long")) }}
 
   {{ if .Params.thumbnail }}
-  <meta property='og:image' content="{{ .Params.thumbnail }}"/>
   <div class="relative max-w-5xl mx-auto px-4">
     <img src="{{ .Params.thumbnail }}" class="rounded-lg shadow-sm w-full object-contain" />
     <div class="absolute top-4 right-8 rounded shadow bg-white text-gray-900 dark:bg-gray-900 dark:text-white px-2 py-0.5">
@@ -11,12 +10,6 @@
     </div>
   </div>
     {{ end }}
-
-
-<!-- <meta property='og:title' content='Title of the article'/>
-<meta property='og:description' content='Description that will show in the preview'/>
-<meta property='og:url' content='//www.example.com/URL of the article'/> -->
-
 
   <!-- Test comment -->
 
