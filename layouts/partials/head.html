@@ -15,8 +15,6 @@
   <meta name="author" content="{{ .Params.Author}}" />
   {{ end -}}
   
-  <meta property='og:image' content="{{ with .Thumbnail }}" />
-
   {{ hugo.Generator }}
 
   {{- $styles := resources.Get "css/styles.css" | postCSS (dict "config" "./assets/css/postcss.config.js") -}}
